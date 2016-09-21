@@ -60,10 +60,10 @@ java -cp build\libs\*; com.netflix.imflibrary.st0429_9.AssetMap asset_map_file_p
 java -cp build\libs\*; com.netflix.imflibrary.st0429_8.PackingList packing_list_file_path
 ```
 ```
-java -cp ./build/libs/*: com.netflix.imflibrary.st2067_2.Composition composition_playlist_file_path
+java -cp build\libs\*; com.netflix.imflibrary.st2067_2.Composition composition_playlist_file_path
 ```
 ```
-java -cp ./build/libs/*: com.netflix.imflibrary.app.PhotonIMPAnalyzer IMP_folder_path
+java -cp build\libs\*; com.netflix.imflibrary.app.PhotonIMPAnalyzer IMP_folder_path
 ```
 ```
 ## JavaDocs
