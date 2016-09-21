@@ -17,6 +17,11 @@ $ ./gradlew clean
 $ ./gradlew build
 $ ./gradlew getDependencies
 
+For Windows please invoke the following
+$ gradlew.bat clean
+$ gradlew.bat build
+$ gradlew.bat getDependencies
+
 ## Sample Command Line Usage
 Having obtained the dependencies using the getDependencies task as illustrated in the Build section of this Wiki, you can run an application as follows:
 
@@ -32,6 +37,27 @@ java -cp ./build/libs/*: com.netflix.imflibrary.st0429_9.AssetMap asset_map_file
 ```
 ```
 java -cp ./build/libs/*: com.netflix.imflibrary.st0429_8.PackingList packing_list_file_path
+```
+```
+java -cp ./build/libs/*: com.netflix.imflibrary.st2067_2.Composition composition_playlist_file_path
+```
+```
+java -cp ./build/libs/*: com.netflix.imflibrary.app.PhotonIMPAnalyzer IMP_folder_path
+```
+
+For Windows please run the following from within the directory containing the build
+```
+java -cp build\libs\*; <fully qualified class name> <zero or more arguments>
+```
+E.g.,
+```
+java -cp build\libs\*; com.netflix.imflibrary.app.IMFTrackFileReader imf_track_file_path working_directory_path
+```
+```
+java -cp build\libs\*; com.netflix.imflibrary.st0429_9.AssetMap asset_map_file_path
+```
+```
+java -cp build\libs\*; com.netflix.imflibrary.st0429_8.PackingList packing_list_file_path
 ```
 ```
 java -cp ./build/libs/*: com.netflix.imflibrary.st2067_2.Composition composition_playlist_file_path
