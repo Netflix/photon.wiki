@@ -1,5 +1,5 @@
 ## Intro
-Photon v5 ([RC1 available here](https://github.com/Netflix/photon/releases/tag/v5.0.0-rc.1)) will introduce several (breaking) changes to API and build system (see changelog in PR for more details). One of the main goals of this update is the separation of analysis (i.e. reading what's there) and validation (i.e. checking for standards compliance). Below is an overview of the most relevant updates to the architecture and validation flow - click on the image for full resolution.
+Photon v5 introduces several (breaking) changes to API and build system. One of the main goals of this update is the separation of analysis (i.e. reading what's there) and validation (i.e. checking for standards compliance). Below is an overview of the most relevant updates to the architecture and validation flow - click on the image for full resolution.
 
 ## Validation Architecture
 Below diagram illustrates the main classes involved in IMF validation. At its core remains `IMPValidator`, providing stateless/static methods for the validation of individual IMF assets and compositions. 
